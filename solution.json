@@ -1,0 +1,6 @@
+{
+  "author": "Семин К.",
+  "language": "Python 3",
+  "build": "python3 -m py_compile main.py",
+  "run": "python3 main.py"
+}
